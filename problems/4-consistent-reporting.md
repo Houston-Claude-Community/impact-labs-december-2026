@@ -30,6 +30,17 @@ This is the problem we know the least about going in. The food bank's team in th
 
 The written definitions alone are valuable. Don't skip them to get to the code.
 
+## Places to start
+
+Different teams can take different pieces of this. A few angles:
+
+- **The definitions.** Write down exactly how each headline figure is calculated, so there's one answer to "what counts."
+- **Same inputs, same answer.** A tool that takes the same exports each month and produces the figures with the working shown.
+- **Check against last month.** Compare a new report to a past one and flag anything that moved more than expected.
+- **Explain the number.** For any figure in the report, show where it came from, step by step.
+- **The report itself.** Produce the monthly summary in the layout leadership already reads.
+- **No code needed:** this is the best problem for people who don't write code. Interview the staff, write the definitions, and build a step-by-step guide anyone could follow.
+
 ## Data
 
 See [`data/`](../data/README.md) for what's available for this problem.

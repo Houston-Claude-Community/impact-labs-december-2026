@@ -10,7 +10,8 @@ This page is the home base for the day. Everything you need is linked from here.
 
 1. **Before Saturday:** [get set up](setup/README.md). It takes 10 to 20 minutes and saves you the first hour of the day.
 2. **Read the four problems** below and think about which one you'd like to work on.
-3. **On the day:** find a team after the kickoff, pick a problem, and build.
+3. **New to this?** Read [First time at something like this?](FIRST-HACKATHON.md)
+4. **On the day:** find a team after the kickoff, pick a problem, and build.
 
 ## The four problems
 
@@ -23,7 +24,7 @@ The food bank's leadership chose these, in their order of priority. Each team wo
 | 3 | [Retail pickups](problems/3-retail-pickups.md) | Decide where each day's rescued food should go while it's still fresh |
 | 4 | [Consistent reporting](problems/4-consistent-reporting.md) | One repeatable way to produce the monthly numbers, so anyone gets the same answer |
 
-Sample data for each problem is in [`data/`](data/README.md).
+Each brief lists several places to start, so teams working on the same problem don't all build the same thing. Sample data for each problem is in [`data/`](data/README.md).
 
 ## The day
 
@@ -34,7 +35,7 @@ Sample data for each problem is in [`data/`](data/README.md).
 | 10:00 AM | Getting started with Claude, led by a technical architect from Anthropic |
 | 10:45 AM | Teams form and start building |
 | 12:30 PM | Lunch |
-| 4:00 PM | Demos |
+| 4:00 PM | Finalist demos |
 | 5:30 PM | Awards |
 | 6:00 PM | Done |
 
@@ -48,7 +49,13 @@ Teams form on the day, right after the kickoff.
 - **Don't have one?** You'll find one in the room. Plenty of people are coming on their own.
 - **Rather build solo?** That's fine too.
 
-You don't need to write code to be useful. The best teams mix people who build software with people who know design, operations, and the problem. Engineers build. Designers shape what the food bank's staff will see and use. Product and operations people own the problem: what to build, what to leave out, and whether it holds up against real cases.
+You don't need to write code to be useful. The best teams mix people who build software with people who know design, operations, and the problem. When teams form, we'll call out five roles so you can see where you fit:
+
+- **Builder:** you'll make it work with Claude
+- **Idea person:** you know the problem or the people it affects
+- **Designer:** you shape what people see and use
+- **Presenter:** you'll tell the story and run the demo
+- **Organizer:** you keep a team on time and on scope
 
 ## Ground rules
 
@@ -66,7 +73,11 @@ You don't need to write code to be useful. The best teams mix people who build s
 
 ## Submitting your project
 
-See [SUBMITTING.md](SUBMITTING.md). Short version: your project, plus a short demo video.
+One submission per team: a short form, a link to your project, and a demo video of about 90 seconds. Judges watch the videos and choose finalists to demo live.
+
+- [How to submit](SUBMITTING.md)
+- [How projects are judged](JUDGING.md)
+- [README template for your project](TEAM-README-TEMPLATE.md)
 
 ## What you get
 

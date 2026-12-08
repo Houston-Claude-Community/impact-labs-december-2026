@@ -32,6 +32,16 @@ A working ordering page for agencies that:
 
 You don't need all three. One of them working well is a real result.
 
+## Places to start
+
+Different teams can take different pieces of this. A few angles:
+
+- **The agency's side.** A simple, phone-friendly page where a pantry sees what's available and places an order in a couple of minutes.
+- **The one-off item.** A quick way for staff to post an unusual donation, with a photo and a quantity, and let agencies claim it.
+- **The bridge.** Something that turns an inventory export into a clean list agencies can read, and turns their orders back into a file the existing system accepts.
+- **Ordering by conversation.** An agency says what it needs in plain words, and the tool builds the order from what's in stock.
+- **No code needed:** map the ordering steps as they are today, mark where agencies get stuck, and design the page a team could build.
+
 ## Data
 
 See [`data/`](../data/README.md) for what's available for this problem.

@@ -30,6 +30,17 @@ A working prioritization and follow-up tool built on realistic made-up donor dat
 
 with a suggested next step and a draft message for each.
 
+## Places to start
+
+Different teams can take different pieces of this. A few angles:
+
+- **The weekly list.** From made-up giving history, produce a short ranked list of who to contact this week and why.
+- **The lapsed donor.** Find people who gave once and stopped, and draft a first note that sounds like a person wrote it.
+- **The first-time donor.** A follow-up plan for the first 90 days after a first gift.
+- **The next step.** For any one donor record, suggest what to do next and draft the message.
+- **Runs inside the food bank.** Design it so staff could run it on real records themselves, with nothing leaving their control.
+- **No code needed:** write the rules for who gets called first and what a good follow-up says, in a form a team could turn into a tool.
+
 ## Data
 
 See [`data/`](../data/README.md) for what's available for this problem. If you need more donor records than are provided, generate them. Claude is good at producing realistic made-up data from a description of the fields.

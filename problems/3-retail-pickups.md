@@ -35,6 +35,17 @@ A tool that takes a day's expected pickups and recommends, for each one:
 
 with the reason shown, so a dispatcher can overrule it.
 
+## Places to start
+
+Different teams can take different pieces of this. A few angles:
+
+- **The morning plan.** Take a day's expected pickups and recommend where each one goes, with the reason shown.
+- **Fresh first.** Focus only on deli and bakery items with about a day left, and get those to an agency fast.
+- **Who can take it.** Match a pickup to agencies by what each can accept, when it's open, and how far away it is.
+- **Tell the agency.** Once a decision is made, draft the message to the agency or the volunteer driver.
+- **Worth the truck?** Help decide when a small load should go direct instead of using warehouse truck space.
+- **No code needed:** write down how a good dispatcher decides, case by case, so a team can build to it.
+
 ## Data
 
 See [`data/`](../data/README.md) for what's available for this problem.
