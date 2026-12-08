@@ -6,14 +6,22 @@ There are two steps: a Console account for your credits, and Claude on your lapt
 
 ## Step 1: Set up your Console account
 
-Everyone gets $100 in Claude API credits for the day. We'll share a link at the start, and **it only works for a Claude Console account under the same email you used to register on Luma.**
+Everyone gets $100 in Claude API credits for the day. To claim them you need a Claude Console account, which is separate from a Claude.ai subscription.
 
-1. Go to [platform.claude.com](https://platform.claude.com).
-2. Sign in with the email you registered with. Create an account if you don't have one.
+1. Go to [platform.claude.com](https://platform.claude.com) and sign in with **the same email you used to register on Luma**. Create an account if you don't have one.
+2. Go to **Settings**, then **Organization**, and find your **Organization ID**. You'll paste it in on Saturday, so know where it is.
 
-That's it for now. You'll redeem the credits on Saturday morning.
+That's it for now. On Saturday we'll put the claim link on screen at the start of the day. Then:
 
-The Console is where API credits live. It's separate from a Claude.ai subscription. If you already have a Claude subscription, you're welcome to build with that too.
+3. Open the claim link, paste your Organization ID, and submit once.
+4. Credits show up within a few minutes. Then create a key under **Settings**, then **API keys**.
+
+### Good to know
+
+- **The credits are for the Claude API**, which is what Claude Code uses in the terminal. They don't apply to a Claude.ai plan or to the desktop app.
+- **Building in the desktop app?** You'll use your own Claude account, and that works fine.
+- **One person with working credits is enough for a team.** Some claims don't go through on the day, for reasons nobody in the room controls. If yours doesn't, pair up, keep building, and tell a host so we can sort it out afterward.
+- **Keep your API key private.** Don't paste it into a file you commit or share it in a chat.
 
 ## Step 2: Get Claude on your laptop
 
