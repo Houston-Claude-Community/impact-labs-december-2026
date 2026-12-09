@@ -1,6 +1,6 @@
 # Submitting your project
 
-One submission per team. The link to the submission form and the deadline are shared at kickoff.
+One submission per team. **Submissions close at 3:30 PM.** The link to the submission form is shared at kickoff.
 
 You can submit more than once. The latest submission is the one that counts, so submit early and update it.
 
