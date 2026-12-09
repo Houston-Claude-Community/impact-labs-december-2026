@@ -22,7 +22,7 @@ Each finalist is scored from 1 to 5 in four areas. All four count equally. If tw
 
 ## How the afternoon goes
 
-1. **Submissions close** before demos start. The exact time is announced at kickoff.
+1. **Submissions close at 3:30 PM**, half an hour before demos start.
 2. **Judges review every submission.** They read each team's one-line description and watch the demo videos.
 3. **Finalists are announced.** Judges choose a small group of teams to demo live, with each of the four problems represented where possible.
 4. **Finalists demo live**, about five minutes each: three to show it, two for questions.
@@ -33,4 +33,4 @@ Every team's work goes to the food bank, finalist or not.
 
 ## Who judges
 
-A small panel that includes someone from the Montgomery County Food Bank and someone who builds with Claude. Anyone who helped a team during the day sits out that team's score.
+A small panel: your hosts, Kelsey Ruger and Reme Ekoh, with someone from the Montgomery County Food Bank and someone who builds with Claude. Anyone who helped a team during the day sits out that team's score.

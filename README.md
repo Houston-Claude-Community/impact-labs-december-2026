@@ -1,6 +1,6 @@
 # Houston Claude Code Impact Lab
 
-**Saturday, December 12, 2026 · 9:00 AM to 6:00 PM · University of Houston, CBB 328**
+**Saturday, December 12, 2026 · Check-in opens 8:30 AM, program 9:00 AM to 6:00 PM · University of Houston, CBB 328**
 
 A one-day build for the Montgomery County Food Bank. Teams pick one of four problems from the food bank's daily work and build a working solution with Claude. Everything built goes to the food bank to use.
 
@@ -30,16 +30,17 @@ Each brief lists several places to start, so teams working on the same problem d
 
 | Time | What |
 |---|---|
-| 9:00 AM | Check-in and breakfast |
-| 9:30 AM | Welcome, and the food bank introduces the problems |
-| 10:00 AM | Getting started with Claude, led by a technical architect from Anthropic |
-| 10:45 AM | Teams form and start building |
+| 8:30 AM | Check-in and breakfast |
+| 9:00 AM | Welcome, and the food bank introduces the problems |
+| 9:30 AM | Getting started with Claude, led by a technical architect from Anthropic |
+| 10:15 AM | Teams form and start building |
 | 12:30 PM | Lunch |
+| 3:30 PM | Submissions close |
 | 4:00 PM | Finalist demos |
-| 5:30 PM | Awards |
+| 5:30 PM | Winners announced |
 | 6:00 PM | Done |
 
-Times may shift a little on the day. Please plan to stay through demos.
+The program starts at 9:00 sharp, so please check in by then. Times may shift a little on the day. Please plan to stay through demos.
 
 ## Teams
 
@@ -73,7 +74,7 @@ You don't need to write code to be useful. The best teams mix people who build s
 
 ## Submitting your project
 
-One submission per team: a short form, a link to your project, and a demo video of about 90 seconds. Judges watch the videos and choose finalists to demo live.
+One submission per team: a short form, a link to your project, and a demo video of about 90 seconds. Submissions close at 3:30 PM. Judges watch the videos and choose finalists to demo live.
 
 - [How to submit](SUBMITTING.md)
 - [How projects are judged](JUDGING.md)
