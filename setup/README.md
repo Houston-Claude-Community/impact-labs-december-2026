@@ -8,8 +8,10 @@ There are two steps: a Console account for your credits, and Claude on your lapt
 
 Everyone gets $100 in Claude API credits for the day. To claim them you need a Claude Console account, which is separate from a Claude.ai subscription.
 
-1. Go to [platform.claude.com](https://platform.claude.com) and sign in with **the same email you used to register on Luma**. Create an account if you don't have one.
-2. Go to **Settings**, then **Organization**, and find your **Organization ID**. You'll paste it in on Saturday, so know where it is.
+1. Go to [platform.claude.com](https://platform.claude.com) and sign in with **the same email you used to register on Luma**. The credits are tied to that email, so a different one won't work. Create an account if you don't have one.
+2. Go to **Settings**, then **Organization**, and find your **Organization ID**. You'll paste it in on Saturday, so know where it is. Use the one from the Console, not anything from your Claude.ai profile.
+
+**Do this by Thursday, December 10 if you can.** Brand-new accounts sometimes get rejected when they claim credits, so an account that's a day or two old is safer than one made Saturday morning.
 
 That's it for now. On Saturday we'll put the claim link on screen at the start of the day. Then:
 
