@@ -3,7 +3,7 @@
 > Copy this file into your own repo as `README.md` and fill it in. Delete these instruction lines when you're done.
 
 **Team:** [team name]
-**Problem:** [Partner agency ordering / Donor outreach / Retail pickups / Consistent reporting]
+**Problem:** [Near-date food / Donors to call / Partner ordering / Sensitive records]
 **Built at:** Houston Claude Code Impact Lab, December 12, 2026
 
 ## In one line

@@ -15,16 +15,29 @@ This page is the home base for the day. Everything you need is linked from here.
 
 ## The four problems
 
-The food bank's leadership chose these, in their order of priority. Each team works on one.
+The food bank chose these from its daily work. Each team works on one.
 
 | | Problem | In one line |
 |---|---|---|
-| 1 | [Partner agency ordering](problems/1-partner-agency-ordering.md) | A simpler front door for pantries to order food, without replacing the system underneath |
-| 2 | [Donor outreach](problems/2-donor-outreach.md) | Help a small team see which donors to reach next, and how |
-| 3 | [Retail pickups](problems/3-retail-pickups.md) | Decide where each day's rescued food should go while it's still fresh |
-| 4 | [Consistent reporting](problems/4-consistent-reporting.md) | One repeatable way to produce the monthly numbers, so anyone gets the same answer |
+| 1 | [Near-date food](problems/1-near-date-food.md) | Get food that's close to its date to the right place while it's still good |
+| 2 | [Donors to call](problems/2-donors-to-call.md) | Help a small team see which donors to call next, and why |
+| 3 | [Partner ordering](problems/3-partner-ordering.md) | Make it easier for partner agencies to order, beside the system they use today |
+| 4 | [Sensitive records](problems/4-sensitive-records.md) | Put AI to work on monthly partner reports or mailed checks without putting people at risk |
 
-Each brief lists several places to start, so teams working on the same problem don't all build the same thing. Sample data for each problem is in [`data/`](data/README.md).
+Each brief lists several places to start, so teams working on the same problem don't all build the same thing. Sample data for each problem is in [`data/`](data/README.md), prepared by the food bank. Everything in it is invented.
+
+## A good-looking demo isn't enough. Make it plug in.
+
+These rules come from the food bank and from how it runs today. A build that follows them is one staff could actually try.
+
+1. **Start from an export that exists.** The sample files mirror what staff can pull today. There's no live feed from the warehouse or donor systems.
+2. **Hand back something usable on Monday.** A spreadsheet, an email draft, a printed sheet, a file another system already accepts.
+3. **Acknowledge the constraints.** Every problem comes with hard limits the food bank set, listed under "What you can't change" in its brief. You can't build just anything: read them first and build inside them. For example, nothing writes into Primarius, Raiser's Edge, Airtable or Link2Feed. A person makes every change.
+4. **A person checks before anything goes out.** Nothing reaches a partner, donor or neighbor without staff approving it.
+5. **Know who runs it.** Most office staff have Claude. Warehouse staff and drivers don't, so their part has to be paper, email or a screen they already use.
+6. **Use IDs, not names.** Work on record IDs and totals. The food bank is still setting its rules for donor data in AI, and records about neighbors stay out entirely.
+7. **Name the owner.** At the food bank, a tool counts as done only when a named staff member owns it. Say whose job it would help.
+8. **Show input and output.** Demo on these files: what went in, what came out, and what a person still decides.
 
 ## The day
 
@@ -60,7 +73,7 @@ You don't need to write code to be useful. The best teams mix people who build s
 
 ## Ground rules
 
-- **Sample and made-up data only.** Never real personal records. If you need donor or client data, generate it.
+- **Sample and made-up data only.** Never real personal records. If you need more data, generate it.
 - **Build beside the food bank's systems, not in place of them.** They can't replace their core systems, so the useful thing is something that sits next to what they have.
 - **Build for the people who'll use it.** Food bank staff are in the room all day. Ask them questions, and show them what you're making early.
 - **A working prototype beats a big plan.** Six hours is short. Pick a small piece and make it work.
