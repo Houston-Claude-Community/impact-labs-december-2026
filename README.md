@@ -107,7 +107,7 @@ Thank you to the Wolff Center for Entrepreneurship at the Bauer College of Busin
 
 ## Photos and video
 
-We'll be taking photos and filming during the day. If you'd rather not be in them, tell us at check-in.
+We'll be taking photos and short videos on our phones during the day. If you'd rather not be in them, tell us at check-in.
 
 ## Your hosts
 
