@@ -7,15 +7,16 @@ You can submit more than once. The latest submission is the one that counts, so 
 ## What you'll be asked for
 
 - **Team name**
-- **Team members**
+- **Team members:** full names, up to five
+- **LinkedIn profile links** (optional), so we can tag you if you win
 - **Which problem you worked on**
-- **A one-line description:** who it's for and what it does
-- **The person it's for, before and after:** who they are, what's hard today, and what changes
-- **What it does,** in two or three sentences
-- **What's real and what's faked.** Every one-day project fakes something. Say what.
 - **A link to your project** (see below)
+- **What it does:** the problem, and how Claude powers your solution
+- **Who it's for:** the person it solves a problem for
+- **What's real and what's faked.** Every one-day project fakes something. Say what.
+- **A live link,** if you have one (optional)
 - **A link to your demo video**
-- **Whether it's OK to share your project publicly**
+- **Whether it's OK to share your project and video publicly**
 
 ## Your project link
 
